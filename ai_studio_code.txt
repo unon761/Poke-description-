@@ -1,0 +1,2 @@
+# This is a Node.js / Express project.
+# If Render attempted to build with Python, please change the Environment setting in Render to Node.
