@@ -1,0 +1,2 @@
+# Node.js / Express Telegram OCR Bot
+# If Render attempts to run Python, ensure Language/Environment is set to Node.
